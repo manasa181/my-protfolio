@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Manasa | Portfolio</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #050505, #16002b);
+            color: white;
+            line-height: 1.6;
+        }
+
+        header {
+            text-align: center;
+            padding: 80px 20px;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+
+        header h1 {
+            font-size: 55px;
+            color: #c77dff;
+            margin-bottom: 15px;
+        }
+
+        header h2 {
+            font-size: 25px;
+            color: #ffffff;
+            margin-bottom: 20px;
+        }
+
+        header p {
+            max-width: 650px;
+            color: #cccccc;
+            font-size: 18px;
+        }
+
+        .button {
+            display: inline-block;
+            margin-top: 30px;
+            padding: 12px 25px;
+            background: #8e2de2;
+            color: white;
+            text-decoration: none;
+            border-radius: 25px;
+            transition: 0.3s;
+        }
+
+        .button:hover {
+            background: #c77dff;
+            transform: scale(1.05);
+        }
+
+        section {
+            max-width: 1000px;
+            margin: auto;
+            padding: 70px 25px;
+        }
+
+        section h2 {
+            text-align: center;
+            font-size: 35px;
+            color: #c77dff;
+            margin-bottom: 35px;
+        }
+
+        .about {
+            text-align: center;
+            color: #cccccc;
+            font-size: 18px;
+        }
+
+        .skills {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .skill {
+            background: #21003d;
+            border: 1px solid #8e2de2;
+            padding: 12px 25px;
+            border-radius: 25px;
+            color: #e5c7ff;
+        }
+
+        .projects {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+        }
+
+        .card {
+            background: #12001f;
+            border: 1px solid #552080;
+            padding: 25px;
+            border-radius: 15px;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+            border-color: #c77dff;
+        }
+
+        .card h3 {
+            color: #c77dff;
+            margin-bottom: 10px;
+        }
+
+        .card p {
+            color: #cccccc;
+        }
+
+        .services {
+            text-align: center;
+        }
+
+        .services p {
+            color: #cccccc;
+            margin: 10px;
+        }
+
+        .contact {
+            text-align: center;
+        }
+
+        .contact p {
+            color: #cccccc;
+            font-size: 18px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 25px;
+            background: #08000f;
+            color: #888888;
+        }
+
+        @media (max-width: 600px) {
+            header h1 {
+                font-size: 40px;
+            }
+
+            header h2 {
+                font-size: 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HOME -->
+    <header>
+        <h1>Hi, I'm Manasa 👋</h1>
+
+        <h2>BCA Student | Python Beginner | Web Developer</h2>
+
+        <p>
+            I am learning Python, HTML and CSS and creating simple
+            programs and websites.
+        </p>
+
+        <a href="#projects" class="button">View My Projects</a>
+    </header>
+
+
+    <!-- ABOUT -->
+    <section id="about">
+        <h2>About Me</h2>
+
+        <p class="about">
+            I am a BCA student passionate about learning programming
+            and web development. I enjoy creating simple Python
+            programs, websites and small projects while improving
+            my technical skills.
+        </p>
+    </section>
+
+
+    <!-- SKILLS -->
+    <section id="skills">
+        <h2>My Skills</h2>
+
+        <div class="skills">
+            <div class="skill">Python</div>
+            <div class="skill">HTML</div>
+            <div class="skill">CSS</div>
+            <div class="skill">VS Code</div>
+            <div class="skill">Basic Computer Skills</div>
+        </div>
+    </section>
+
+
+    <!-- PROJECTS -->
+    <section id="projects">
+        <h2>My Projects</h2>
+
+        <div class="projects">
+
+            <div class="card">
+                <h3>🧮 Python Calculator</h3>
+                <p>
+                    A simple Python calculator that performs
+                    basic mathematical operations.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>📊 Student Grade Calculator</h3>
+                <p>
+                    A Python program that calculates total,
+                    average and grade.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>❤️ Heart Animation</h3>
+                <p>
+                    A Python Turtle project that creates
+                    a heart animation.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>💻 Personal Portfolio</h3>
+                <p>
+                    A personal portfolio website created
+                    using HTML and CSS.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- SERVICES -->
+    <section id="services">
+        <h2>My Services</h2>
+
+        <div class="services">
+            <p>🐍 Simple Python Programs</p>
+            <p>🌐 Basic HTML Websites</p>
+            <p>🎨 Simple Web Page Design</p>
+            <p>📁 Beginner Portfolio Websites</p>
+        </div>
+    </section>
+
+
+    <!-- CONTACT -->
+    <section id="contact">
+        <h2>Contact Me</h2>
+
+        <div class="contact">
+            <p>📧 Email: manasar03112007@gmail.com</p>
+             
+            <a href="https://mail.google.com/mail/?view=cm&fs=1&to=manasar03112007@gmail.com" target="_blank" class="button"></a>
+                Contact Me
+            </a>
+        </div>
+    </section>
+
+
+    <footer>
+        <p>© 2026 Manasa | My Portfolio</p>
+    </footer>
+
+</body>
+</html>
